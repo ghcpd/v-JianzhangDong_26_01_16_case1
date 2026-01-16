@@ -1,0 +1,274 @@
+/**
+ * Main App Styles
+ * 
+ * Global application styles and layout.
+ * 
+ * DESIGN SYSTEM SUMMARY:
+ * 
+ * COLOR PALETTE:
+ * - Primary: #6BA3D9 (soft blue) - Main interactive elements
+ * - Light Blue: #E3F2FD - Light backgrounds
+ * - White: #FFFFFF - Card backgrounds
+ * - Dark: #2C3E50 - Primary text
+ * - Gray: #7F8C8D - Secondary text
+ * - Light Gray: #ECF0F1 - Borders
+ * - Success: #27AE60 - Success states
+ * - Warning: #F39C12 - Warning states
+ * - Danger: #E74C3C - Error/delete states
+ * 
+ * TYPOGRAPHY:
+ * - Font: 'Inter', sans-serif
+ * - Base size: 14px
+ * - Line height: 1.5
+ * 
+ * SPACING:
+ * - Base unit: 8px
+ * - Scale: 8, 12, 16, 20, 24, 32, 40, 48px
+ * 
+ * BORDER RADIUS:
+ * - Small: 6px
+ * - Medium: 8px
+ * - Large: 12px
+ * - XLarge: 16px
+ * - Pills: 20px
+ * 
+ * SHADOWS:
+ * - Small: 0 2px 8px rgba(0, 0, 0, 0.08)
+ * - Medium: 0 4px 16px rgba(107, 163, 217, 0.15)
+ * - Large: 0 8px 32px rgba(0, 0, 0, 0.15)
+ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #E3F2FD 0%, #F5F7FA 100%);
+  min-height: 100vh;
+  color: #2C3E50;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.app-header {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 24px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.app-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2C3E50;
+  margin: 0 0 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: #7F8C8D;
+  margin: 0;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  background: #6BA3D9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  white-space: nowrap;
+}
+
+.btn-primary:hover {
+  background: #5A92C8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 163, 217, 0.3);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Navigation Tabs */
+.nav-tabs {
+  background: white;
+  border-bottom: 2px solid #ECF0F1;
+  position: sticky;
+  top: 88px;
+  z-index: 99;
+}
+
+.nav-tabs {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 8px;
+}
+
+.nav-tab {
+  padding: 16px 24px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #7F8C8D;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-tab:hover {
+  color: #6BA3D9;
+  background: #F8F9FA;
+}
+
+.nav-tab.active {
+  color: #6BA3D9;
+  border-bottom-color: #6BA3D9;
+}
+
+.tab-icon {
+  font-size: 18px;
+}
+
+/* Main Content */
+.app-content {
+  flex: 1;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+/* Footer */
+.app-footer {
+  background: white;
+  border-top: 1px solid #ECF0F1;
+  padding: 20px 24px;
+  text-align: center;
+  color: #95A5A6;
+  font-size: 13px;
+  margin-top: auto;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F7FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #BDC3C7;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #95A5A6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 16px 0;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 16px;
+  }
+
+  .app-title {
+    font-size: 24px;
+  }
+
+  .btn-primary {
+    width: 100%;
+  }
+
+  .nav-tabs {
+    padding: 0 16px;
+    top: 120px;
+  }
+
+  .nav-tab {
+    flex: 1;
+    justify-content: center;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+
+  .app-content {
+    padding: 24px 16px;
+  }
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mt-4 { margin-top: 32px; }
+
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mb-3 { margin-bottom: 24px; }
+.mb-4 { margin-bottom: 32px; }
+
+.p-1 { padding: 8px; }
+.p-2 { padding: 16px; }
+.p-3 { padding: 24px; }
+.p-4 { padding: 32px; }
