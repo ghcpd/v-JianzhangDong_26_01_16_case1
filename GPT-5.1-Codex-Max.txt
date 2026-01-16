@@ -1,0 +1,104 @@
+User: You are a senior frontend engineer. Please generate a complete UI Case sample according to the following requirements:
+
+1. Real-world Use Case: Personal Book Collection & Reading Dashboard
+A user wants to track their books, including those read and those they plan to read. They can record ratings, notes, and genres, and view summaries and trends to understand their reading habits.
+
+2. Functional Requirements: Implement the following 5 features:
+   (1) Add a Book
+       Record title, genre(s), reading status (Read / Want to Read), rating, and optional notes. Track the date added.
+   (2) Edit Book Details
+       Update any book information; support batch updates.
+   (3) Delete a Book
+       Remove a book with a confirmation prompt.
+   (4) View Book List
+       Display all books in a table or card format with sorting and search options.
+   (5) Reading Summary Dashboard
+       Show total books, read vs. want-to-read counts, average rating, and visual charts (genre distribution, monthly reading trends).
+
+3. Technical Requirements:
+   - Programming language: React.js (with TypeScript)
+   - Page style: Modern minimalistic card/grid layout
+   - Layout should be clean and visually appealing, with an overall color tone of soft blue and white accents.
+   - UI should be aesthetically pleasing, well-aligned, responsive, with clear visual hierarchy.
+   - Include comments or documentation about fonts, colors, spacing, and layout for easier UI aesthetics evaluation.
+
+4. Startup Script:
+   - Generate a `start.bat` file that can start the project on Windows with a single click or command and automatically open the default browser to view the page.
+   - Ensure the startup process is simple, with no hidden dependencies or complex configuration.
+
+5. Documentation:
+   - Generate a `README.md` file containing:
+     - Project overview and real-world use case.
+     - List of features and explanation of how each feature is implemented.
+     - Instructions on how to run `start.bat` to view the UI.
+     - Any dependency installation or environment requirements (if applicable).
+   - Documentation should be clear and easy to follow so anyone can replicate the setup.
+
+6. Additional Requirements:
+   - Code should be clean, with intuitive naming and complete comments.
+   - UI output and test logs should be self-explanatory.
+   - Use a clear project structure.
+
+GitHub Copilot: Using "Create New Workspace"
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1)
+
+Created 3 todos
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/components)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/styles)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/package.json)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/tsconfig.json)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/tsconfig.node.json)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/vite.config.ts)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/index.html)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/main.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/styles/theme.css)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/components/BookForm.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/types.ts)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/components/BookList.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/components/Dashboard.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/components/BatchEditBar.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/src/App.tsx)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/start.bat)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_16_case1/GPT-5.1-Codex-Max/v-JianzhangDong_26_01_16_case1/README.md)
+
+Completed: *Initialize React TS project structure* (1/3)
+
+- Built a React + TypeScript Vite app with soft-blue card/grid aesthetic: core state and feature wiring live in App.tsx; reusable pieces in components and theme tokens in theme.css.
+- Implemented all flows: add/edit (reusing the form), delete with confirmation, search/sortable list with multi-select, batch updates for status/rating, and a summary dashboard with CSS-driven genre and monthly trend bars.
+- Added startup helper start.bat for one-click install-and-run on Windows and documented setup/usage plus design notes in README.md; project config includes Vite/TS scaffolding and modern font import.
+
+Next steps: run start.bat (or `npm install` then `npm run dev -- --open`) to view the UI; consider adding persistence (localStorage or backend) and basic tests if you want durability checks.
+
+Made changes.
+
+User: start it
+
+GitHub Copilot: Ran terminal command: .\start.bat
+
+Checked background terminal output
+
+Ran terminal command: npm install
+
+Ran terminal command: npm run dev -- --host --open
+
+Dev server is up on http://localhost:5173/ (auto-opened). Terminal session: 3f61b440-7692-4a88-807f-fbcb303f4e21. Stop anytime with Ctrl+C in that terminal.
